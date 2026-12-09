@@ -1,20 +1,20 @@
 {
-  "name": "finvizfinance",
-  "package": "finvizfinance",
-  "version": "1.0.0",
-  "title": "مكتبة finvizfinance — مكتبة finvizfinance للغة APL للغة APL",
-  "description": "مكتبة finvizfinance للغة APL. كلمات عربية للغة APL تلف حزمة finvizfinance.",
-  "entry": "finvizfinance_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "finvizfinance"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "finvizfinance"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-finvizfinance"
+ "name": "finvizfinance",
+ "package": "finvizfinance",
+ "version": "1.0.0",
+ "title": "مكتبة finvizfinance للغة APL",
+ "description": "مكتبة finvizfinance للغة APL. كلمات عربية للغة APL تلف حزمة finvizfinance.",
+ "entry": "finvizfinance_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "finvizfinance"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "finvizfinance"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-finvizfinance"
 }
