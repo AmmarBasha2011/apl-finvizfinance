@@ -3,7 +3,7 @@
  "package": "finvizfinance",
  "version": "1.0.0",
  "title": "مكتبة finvizfinance للغة APL",
- "description": "مكتبة finvizfinance للغة APL. كلمات عربية للغة APL تلف حزمة finvizfinance.",
+ "description": "جلب بيانات الأسهم من Finviz بأسماء عربية: عرض المصفّي وأداء القطاعات.",
  "entry": "finvizfinance_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
